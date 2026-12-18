@@ -2,6 +2,7 @@
 
 import argparse
 import os
+import sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -102,6 +103,12 @@ def run(
 
 
 def main(argv: list[str] | None = None) -> None:
+    if argv is None:
+        argv = sys.argv[1:]
+    if not argv:
+        run()
+        return
+
     parser = argparse.ArgumentParser(prog="quick-web", description="Host files over HTTP.")
     subparsers = parser.add_subparsers(dest="command", required=True)
 

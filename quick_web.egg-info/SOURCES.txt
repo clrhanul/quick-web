@@ -1,0 +1,9 @@
+README.md
+http_const.py
+pyproject.toml
+quick_web.py
+quick_web.egg-info/PKG-INFO
+quick_web.egg-info/SOURCES.txt
+quick_web.egg-info/dependency_links.txt
+quick_web.egg-info/entry_points.txt
+quick_web.egg-info/top_level.txt

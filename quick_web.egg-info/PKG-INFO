@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: quick-web
+Version: 0.1.0
+Summary: Serve files from a directory over HTTP
+Requires-Python: >=3.10
